@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://km78hemlay0b"]
+
+[ext_resource type="Script" uid="uid://cd5yl07lilb8j" path="res://scripts/Book.cs" id="1_a87uv"]
+[ext_resource type="PackedScene" uid="uid://bo44vysvhybvf" path="res://resources/book/medieval_open_book_2.glb" id="1_pu0g8"]
+[ext_resource type="PackedScene" uid="uid://bglxkmbmic3ha" path="res://scenes/canvas_layer.tscn" id="3_ceoqc"]
+
+[node name="Book" type="Node3D" unique_id=492899690 node_paths=PackedStringArray("canvasLayer")]
+script = ExtResource("1_a87uv")
+text = "Death Note
+
+Человек, чьё имя будет записано в этой тетради — умрёт.
+Эффект тетради не подействует, если пишущий имя не будет знать, как выглядит лицо того, кто должен умереть. Таким образом, люди с одинаковыми именами и фамилиями не умирают.
+Если причина смерти не указана, человек умрёт через 40 секунд от сердечного приступа.
+Если причина смерти написана в течение 40 секунд после имени, то так оно и случится.
+После написания обстоятельств смерти, детали смерти должны быть записаны в следующие 6 минут 40 секунд."
+canvasLayer = NodePath("CanvasLayer")
+metadata/_custom_type_script = "uid://cd5yl07lilb8j"
+
+[node name="Sketchfab_Scene" parent="." unique_id=161297564 instance=ExtResource("1_pu0g8")]
+transform = Transform3D(1, 0, 0, 0, -0.017718863, 0.999843, 0, -0.999843, -0.017718863, 0, 0, 0)
+
+[node name="CanvasLayer" parent="." unique_id=545101296 instance=ExtResource("3_ceoqc")]

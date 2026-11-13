@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://emqk33linp67"]
+
+[ext_resource type="PackedScene" uid="uid://dwm6ryffsljb8" path="res://resources/note/Note.glb" id="1_ku001"]
+[ext_resource type="Script" uid="uid://c62up0jlw6vr" path="res://scripts/Note.cs" id="1_tqwf5"]
+[ext_resource type="PackedScene" uid="uid://bglxkmbmic3ha" path="res://scenes/canvas_layer.tscn" id="3_b5sp0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4kxuq"]
+size = Vector3(0.8442383, 3.0645752, 2.2872314)
+
+[node name="Note" type="StaticBody3D" unique_id=2033260006 node_paths=PackedStringArray("canvasLayer")]
+transform = Transform3D(-0.0044946955, -0.9999899, 0, 0.9999899, -0.0044946955, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("1_tqwf5")
+Text = "Не смотри на него..."
+canvasLayer = NodePath("CanvasLayer")
+metadata/_custom_type_script = "uid://c62up0jlw6vr"
+
+[node name="Sketchfab_Scene" parent="." unique_id=552652718 instance=ExtResource("1_ku001")]
+
+[node name="CanvasLayer" parent="." unique_id=545101296 instance=ExtResource("3_b5sp0")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=883308136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07788086, 0.21929932, -0.04168701)
+shape = SubResource("BoxShape3D_4kxuq")

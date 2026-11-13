@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bglxkmbmic3ha"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=545101296]
+
+[node name="TextureRect" type="ColorRect" parent="." unique_id=187521530]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -18.0
+offset_top = -18.0
+offset_right = 22.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.43529412)
+
+[node name="TextureRect2" type="ColorRect" parent="." unique_id=1175729198]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -222.0
+offset_top = -303.0
+offset_right = 217.0
+offset_bottom = 296.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1861619199]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.49300003
+anchor_right = 0.5
+anchor_bottom = 0.49300003
+offset_left = -202.0
+offset_top = -260.46402
+offset_right = 197.0
+offset_bottom = 260.53598
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 12
+fit_content = true
+scroll_active = false

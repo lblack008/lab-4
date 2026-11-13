@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://e3kb4u7s7dhi"]
+
+[ext_resource type="PackedScene" uid="uid://xm3tde032do5" path="res://scenes/Player.tscn" id="1_1kc1q"]
+[ext_resource type="PackedScene" uid="uid://dcsq5meq6fplu" path="res://resources/apartment_baked/apartment__baked.glb" id="1_ulcgi"]
+[ext_resource type="PackedScene" uid="uid://bk2ogo5xb7kla" path="res://scenes/Door.tscn" id="3_4msxo"]
+[ext_resource type="PackedScene" uid="uid://emqk33linp67" path="res://scenes/Note.tscn" id="4_5fb3c"]
+[ext_resource type="PackedScene" uid="uid://km78hemlay0b" path="res://scenes/Book.tscn" id="5_gjmho"]
+[ext_resource type="PackedScene" uid="uid://j6rjbh68rupx" path="res://scenes/Furniture.tscn" id="6_t7and"]
+
+[node name="Node3D" type="Node3D" unique_id=743209400]
+
+[node name="CharacterBody3D" parent="." unique_id=4254125 instance=ExtResource("1_1kc1q")]
+MouseSensitivity = 0.006
+
+[node name="Apartment" type="Node3D" parent="." unique_id=231299832]
+
+[node name="Sketchfab_Scene" parent="Apartment" unique_id=1365537174 instance=ExtResource("1_ulcgi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.708, 0, -1.626)
+
+[node name="Sketchfab_Scene2" parent="Apartment" unique_id=991430406 instance=ExtResource("1_ulcgi")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 7.196, 0, 8.515)
+
+[node name="Door" parent="Apartment" unique_id=1234180736 instance=ExtResource("3_4msxo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.468, 0, 3.439)
+
+[node name="Door2" parent="Apartment" unique_id=1925159137 instance=ExtResource("3_4msxo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.621, 0, 5.096)
+
+[node name="Door3" parent="Apartment" unique_id=1035501430 instance=ExtResource("3_4msxo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1.0202302, 0, 1, 0, -4.371139e-08, 5.3, 0, 1.829)
+
+[node name="Furniture" parent="Apartment" unique_id=2125033486 instance=ExtResource("6_t7and")]
+transform = Transform3D(0.012183913, 0, -0.49985158, 0, 0.5, 0, 0.49985158, 0, 0.012183913, 1.5396845, 0.06329775, 1.957917)
+
+[node name="Note" parent="Apartment" unique_id=211151542 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(0.005962161, 0.0003325022, 0.099821545, -0.0055682217, 0.09984485, 0, -0.09966666, -0.005558284, 0.005971424, 3.70679, 1.4627546, 0.18183923)
+
+[node name="Book" parent="Apartment" unique_id=1614010340 instance=ExtResource("5_gjmho")]
+transform = Transform3D(-0.29925907, 0, 0.021071332, 0, 0.29999998, 0, -0.021071332, 0, -0.29925907, 3.417, 1, -0.151)
