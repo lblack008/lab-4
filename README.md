@@ -83,63 +83,65 @@
 
 ### 3. Структура сцен и скриптов
 
-* **Player**
-- Speed — скорость передвижения.
-- MouseSensitivity — чувствительность мыши.
-- Inventory — список предметов инвентаря, если он используется в сцене.
-- currentFire — начальное количество патронов.
-В дереве игрока должны присутствовать узлы Camera3D, Camera3D/RayCast3D, Camera3D/ShootRayCast3D, CanvasLayer/CameraLabel и CanvasLayer/ShootLabel. Имена и пути должны совпадать с используемыми в скрипте.
+**Player**
+- Speed - скорость передвижения.
+- MouseSensitivity - чувствительность мыши.
+- Inventory - список предметов инвентаря, если он используется в сцене.
+- currentBulletCount - начальное количество патронов.
+В дереве сцены есть узлы Camera3D, Camera3D/RayCast3D, Camera3D/ShootRayCast3D, CanvasLayer/CameraLabel и CanvasLayer/ShootLabel. Имена и пути должны совпадать с используемыми в скрипте.
 
-* **Ghost**
-- moveComponent — компонент движения призрака.
-- visibilityComponent — компонент обнаружения объектов.
-- patrolPoints — маркеры точек патрулирования.
-- patrolWait — пауза перед выбором следующей точки.
-- attackDistance — дистанция атаки.
-- attackInterval — интервал между атаками.
-- slowFactor — множитель скорости после попадания.
-- slowDuration — длительность замедления.
+**Ghost**
+- moveComponent - компонент движения призрака.
+- visibilityComponent - компонент обнаружения объектов.
+- patrolPoints - маркеры точек патрулирования.
+- patrolWait - пауза перед выбором следующей точки.
+- attackDistance - дистанция атаки.
+- attackInterval - интервал между атаками.
+- slowFactor - множитель скорости после попадания.
+- slowDuration - длительность замедления.
 На призраке должны находиться дочерние MoveComponent и VisibilityComponent. У VisibilityComponent также нужно настроить область обнаружения и её collision mask.
 
-* **MoveComponent**
-- speed — скорость движения к цели.
-- stopRadius — расстояние, на котором движение прекращается.
+**MoveComponent**
+- speed - скорость движения к цели.
+- stopRadius - расстояние, на котором движение прекращается.
 Компонент должен быть дочерним узлом CharacterBody3D.
-VisibilityComponent
-- UpdateTime — интервал обновления обнаруженных целей.
+
+**VisibilityComponent**
+- UpdateTime - интервал обновления обнаруженных целей.
 Для корректного обнаружения настройте collision layer и collision mask области. Объекты, которые призрак должен обнаруживать, должны попадать в эту маску.
-HidePlace, Bed и Wardrobe
-У каждого укрытия назначьте три маркера:
-- enterPoint — положение игрока после входа.
-- cameraPoint — положение и поворот камеры внутри укрытия.
-- exitPoint — положение игрока после выхода.
+
+**HidePlace, Bed и Wardrobe**
+У каждого укрытия три маркера:
+- enterPoint - положение игрока после входа.
+- cameraPoint - положение и поворот камеры внутри укрытия.
+- exitPoint - положение игрока после выхода.
 Маркеры должны быть дочерними узлами укрытия и располагаться так, чтобы игрок не появлялся внутри препятствий.
 
-* **Door**
-- health — прочность двери.
-- animationPlayer — узел AnimationPlayer.
+**Door**
+- health - прочность двери.
+- animationPlayer - узел AnimationPlayer.
 В AnimationPlayer должны быть анимации с именами Open, Hit и Destroy. Анимация Destroy должна удалять корневой узел двери после завершения эффекта, если именно такое поведение задано в сцене.
 
-* **Shelve**
-- health — прочность полки.
-- animationPlayer — узел AnimationPlayer.
+**Shelve**
+- health - прочность полки.
+- animationPlayer - узел AnimationPlayer.
 В нём должны быть анимации Hit и Destroy.
 
-* **Book и Note**
-- text / Text — содержимое объекта.
-- canvasLayer — слой интерфейса с RichTextLabel.
+**Book и Note**
+- text / Text - содержимое объекта.
+- canvasLayer - слой интерфейса с RichTextLabel.
 Внутри назначенного CanvasLayer должен находиться узел RichTextLabel с именем RichTextLabel. Для записки закрытие окна также запускает её сбор.
 
-* **GameManager**
-- noteCounter — Label со счётчиком записок.
-- endPanel — панель окончания игры.
-- endMessage — Label с сообщением о результате.
-- requiredNotes — количество записок для победы.
+**GameManager**
+- noteCounter - Label со счётчиком записок.
+- endPanel - панель окончания игры.
+- endMessage - Label с сообщением о результате.
+- requiredNotes - количество записок для победы.
 В основной игровой сцене должен находиться один GameManager. Его Instance используется другими скриптами.
 
- **Bullet**
-- _bulletCount — количество пуль, которое добавляется игроку при подборе.
-Корневой узел сцены — StaticBody3D с дочерними MeshInstance3D и CollisionShape3D на слое взаимодействия игрока.
+**Bullet**
+- _bulletCount - количество пуль, которое добавляется игроку при подборе.
+Корневой узел сцены - StaticBody3D с дочерними MeshInstance3D и CollisionShape3D на слое взаимодействия игрока.
 
 
 ## Запуск
