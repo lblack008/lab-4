@@ -40,6 +40,83 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={
+"materials": {
+"Baseboard": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Baseboard.tres",
+"use_external/path": "uid://x358t1gxr7tr"
+},
+"Ceiling": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Ceiling.tres",
+"use_external/path": "uid://74bh6g7xpfad"
+},
+"Counter": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Counter.tres",
+"use_external/path": "uid://d1ab56peax03u"
+},
+"CounterMetal": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/CounterMetal.tres",
+"use_external/path": "uid://drfa0lrgjrvc7"
+},
+"Door": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Door.tres",
+"use_external/path": "uid://e2q5owcr1rne"
+},
+"DoorHandle": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/DoorHandle.tres",
+"use_external/path": "uid://ccbiurjpbeesd"
+},
+"Floor": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Floor.tres",
+"use_external/path": "uid://daoxrcpniug1x"
+},
+"Glass_material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Glass_material.tres",
+"use_external/path": "uid://3ujb4o0x1lnf"
+},
+"Lamp": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Lamp.tres",
+"use_external/path": "uid://cjweck7dm5hci"
+},
+"Plywood": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Plywood.tres",
+"use_external/path": "uid://dh4p5rge8gctg"
+},
+"Wall1": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Wall1.tres",
+"use_external/path": "uid://dqj85twgqnrm1"
+},
+"Wall2": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Wall2.tres",
+"use_external/path": "uid://bbgdmq0mkfhr6"
+},
+"Wall3": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/Wall3.tres",
+"use_external/path": "uid://iq553yfa744s"
+},
+"WindowFrame": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/WindowFrame.tres",
+"use_external/path": "uid://b2xx4mism74op"
+},
+"WindowPlastic": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://resources/apartment_baked/WindowPlastic.tres",
+"use_external/path": "uid://d2ioijm7agyqt"
+}
+},
 "nodes": {
 "PATH:Sketchfab_model/63a13ab17eef42f89a1d13a1a318585b_fbx/RootNode/Baseboard/Baseboard_Baseboard_0": {
 "generate/physics": true

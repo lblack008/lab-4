@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ccbiurjpbeesd"]
+
+[ext_resource type="Texture2D" uid="uid://dwhdtvqjk0xv1" path="res://resources/apartment_baked/apartment__baked_8.png" id="1_krefc"]
+
+[resource]
+resource_name = "DoorHandle"
+cull_mode = 2
+albedo_texture = ExtResource("1_krefc")
+roughness = 0.98425955
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_operator = 1
+emission_texture = ExtResource("1_krefc")
+metadata/_gltf_primary_texture_coord = 0

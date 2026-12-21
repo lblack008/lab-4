@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dh4p5rge8gctg"]
+
+[ext_resource type="Texture2D" uid="uid://buxuu4ksvbeij" path="res://resources/apartment_baked/apartment__baked_1.png" id="1_4h6f5"]
+
+[resource]
+resource_name = "Plywood"
+albedo_texture = ExtResource("1_4h6f5")
+roughness = 0.5
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 1.5
+emission_operator = 1
+emission_texture = ExtResource("1_4h6f5")
+metadata/_gltf_primary_texture_coord = 0

@@ -39,7 +39,64 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"nodes": {
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/Left door01/Left door01_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/Object010/Object_41/Object010_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/Small closet/Small closet_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/book shelf/book shelf_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/broken door left/Object_30/broken door left_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/broken door right/Object_33/broken door right_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/closet/closet_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/closet003/closet003_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/closet004/Object_38/closet004_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/closet01/closet01_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/closet02/closet02_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/left door 02/left door 02_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/left door 03/left door 03_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/left door 04/left door 04_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/right door 01/right door 01_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/right door 02/right door 02_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/right door 03/right door 03_Material #25_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/bb00889ee0f04cacb8c71b988e96d025_fbx/RootNode/right door 04/right door 04_Material #25_0": {
+"generate/physics": true
+}
+}
+}
 gltf/naming_version=2
 gltf/embedded_image_handling=1
 gltf/texture_map_mode=1

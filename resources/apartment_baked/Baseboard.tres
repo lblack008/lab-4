@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://x358t1gxr7tr"]
+
+[ext_resource type="Texture2D" uid="uid://cu3qjf06kfxfa" path="res://resources/apartment_baked/apartment__baked_3.png" id="1_qpew1"]
+
+[resource]
+resource_name = "Baseboard"
+cull_mode = 2
+albedo_texture = ExtResource("1_qpew1")
+roughness = 0.057736516
+emission = Color(0.9309246, 0.9309246, 0.9309246, 1)
+emission_operator = 1
+emission_texture = ExtResource("1_qpew1")
+metadata/_gltf_primary_texture_coord = 0

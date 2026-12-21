@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bbawo1rynfsar"]
+
+[ext_resource type="Script" uid="uid://bcykaieufagsm" path="res://scripts/other/Ghost.cs" id="1_bo3t2"]
+[ext_resource type="Script" uid="uid://byk3hf53hng6" path="res://scripts/components/VisibilityComponent.cs" id="3_xrxcc"]
+[ext_resource type="Script" uid="uid://cgp1khonmn4jk" path="res://scripts/components/MoveComponent.cs" id="4_s5pdv"]
+[ext_resource type="PackedScene" uid="uid://05gooe4yi10g" path="res://resources/ghost/ghost (1).glb" id="4_xrxcc"]
+[ext_resource type="Texture2D" uid="uid://dujg5yfccflwo" path="res://resources/ghost/ghost (1)_0.jpg" id="5_s5pdv"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_4kxuq"]
+radius = 5.0
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4kxuq"]
+height = 3.6601563
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_75fd3"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0)
+albedo_texture = ExtResource("5_s5pdv")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s5pdv"]
+no_depth_test = true
+albedo_texture = ExtResource("5_s5pdv")
+
+[node name="Ghost" type="CharacterBody3D" unique_id=835149618 node_paths=PackedStringArray("moveComponent", "visibilityComponent", "ghostMeshes") groups=["Enemy"]]
+collision_layer = 128
+collision_mask = 0
+script = ExtResource("1_bo3t2")
+moveComponent = NodePath("MoveComponent")
+visibilityComponent = NodePath("VisibilityComponent")
+ghostMeshes = [NodePath("Sketchfab_Scene/Sketchfab_model/888bfd3a3dfb4ff9bd6b5d89723fda6d_fbx/RootNode/Group001/OilTank002/OilTank002__0"), NodePath("Sketchfab_Scene/Sketchfab_model/888bfd3a3dfb4ff9bd6b5d89723fda6d_fbx/RootNode/Group001/Plane003/Plane003_Material #2_0")]
+
+[node name="VisibilityComponent" type="Area3D" parent="." unique_id=973231902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41758206, 3.1100929, -0.050586224)
+collision_layer = 0
+collision_mask = 131
+script = ExtResource("3_xrxcc")
+metadata/_custom_type_script = "uid://byk3hf53hng6"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="VisibilityComponent" unique_id=180150238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41758206, -1.4127237, 0.050586224)
+shape = SubResource("SphereShape3D_4kxuq")
+
+[node name="MoveComponent" type="Node" parent="." unique_id=1583031304]
+script = ExtResource("4_s5pdv")
+metadata/_custom_type_script = "uid://cgp1khonmn4jk"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1509833249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.634486, 0)
+shape = SubResource("CapsuleShape3D_4kxuq")
+
+[node name="Sketchfab_Scene" parent="." unique_id=2145631168 instance=ExtResource("4_xrxcc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9828237, -1.06905, 0.0029916763)
+
+[node name="OilTank002__0" parent="Sketchfab_Scene/Sketchfab_model/888bfd3a3dfb4ff9bd6b5d89723fda6d_fbx/RootNode/Group001/OilTank002" parent_id_path=PackedInt32Array(2145631168, 595629823) index="0" unique_id=329516202]
+material_override = SubResource("StandardMaterial3D_75fd3")
+
+[node name="Plane003_Material #2_0" parent="Sketchfab_Scene/Sketchfab_model/888bfd3a3dfb4ff9bd6b5d89723fda6d_fbx/RootNode/Group001/Plane003" parent_id_path=PackedInt32Array(2145631168, 1595602986) index="0" unique_id=79030298]
+material_override = SubResource("StandardMaterial3D_s5pdv")
+
+[editable path="Sketchfab_Scene"]

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://btwkyno3pu0cm"]
+
+[ext_resource type="Script" uid="uid://baq18qarie2j" path="res://scripts/furniture/Bed.cs" id="1_h2c8u"]
+[ext_resource type="PackedScene" uid="uid://c7i8x01q8cunu" path="res://resources/bed/old_bed.glb" id="1_t6r4w"]
+
+[node name="Bed" type="Node3D" unique_id=558551482 node_paths=PackedStringArray("enterPoint", "cameraPoint", "exitPoint")]
+script = ExtResource("1_h2c8u")
+enterPoint = NodePath("Enter")
+cameraPoint = NodePath("Camera")
+exitPoint = NodePath("Exit")
+
+[node name="Sketchfab_Scene" parent="." unique_id=474820094 instance=ExtResource("1_t6r4w")]
+collision_mask = 0
+
+[node name="Enter" type="Marker3D" parent="." unique_id=15325490]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+
+[node name="Exit" type="Marker3D" parent="." unique_id=1281131374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.818, 0.1, 0)
+
+[node name="Camera" type="Marker3D" parent="." unique_id=62258446]
+transform = Transform3D(0.17364821, 0, -0.98480767, 0, 0.99999994, 0, 0.98480767, 0, 0.17364821, 0, -0.1, 0)
+
+[editable path="Sketchfab_Scene"]

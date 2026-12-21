@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b6p4tgkq4qou7"]
+
+[ext_resource type="Script" uid="uid://bcevuaxlxdffj" path="res://scripts/furniture/Wardrobe.cs" id="1_82s2s"]
+[ext_resource type="PackedScene" uid="uid://bge67ymc8d6dw" path="res://resources/wardrobe/old_russian_wardrobe_in_1983_v_2.0 (1).glb" id="2_ex7tr"]
+
+[node name="Wardrobe" type="Node3D" unique_id=1318037442 node_paths=PackedStringArray("enterPoint", "cameraPoint", "exitPoint")]
+script = ExtResource("1_82s2s")
+enterPoint = NodePath("Enter")
+cameraPoint = NodePath("Camera")
+exitPoint = NodePath("Exit")
+metadata/_custom_type_script = "uid://bcevuaxlxdffj"
+
+[node name="Enter" type="Marker3D" parent="." unique_id=1286003638]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0.05730915)
+
+[node name="Camera" type="Marker3D" parent="." unique_id=1515913768]
+transform = Transform3D(-0.5735764, 0, 0.8191519, 0, 0.99999976, 0, -0.8191519, 0, -0.57357633, 0.2, 0.7481241, -0.3)
+
+[node name="Exit" type="Marker3D" parent="." unique_id=463669528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.154, 1.159)
+
+[node name="Sketchfab_Scene" parent="." unique_id=1376696991 instance=ExtResource("2_ex7tr")]
+
+[editable path="Sketchfab_Scene"]

@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cjweck7dm5hci"]
+
+[ext_resource type="Texture2D" uid="uid://csdliwupanjcx" path="res://resources/apartment_baked/apartment__baked_10.png" id="1_1m8jn"]
+
+[resource]
+resource_name = "Lamp"
+cull_mode = 2
+albedo_texture = ExtResource("1_1m8jn")
+roughness = 0.9939287
+emission = Color(0.9309246, 0.9309246, 0.9309246, 1)
+emission_operator = 1
+emission_texture = ExtResource("1_1m8jn")
+metadata/_gltf_primary_texture_coord = 0

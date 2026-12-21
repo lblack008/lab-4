@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://emqk33linp67"]
 
 [ext_resource type="PackedScene" uid="uid://dwm6ryffsljb8" path="res://resources/note/Note.glb" id="1_ku001"]
-[ext_resource type="Script" uid="uid://c62up0jlw6vr" path="res://scripts/Note.cs" id="1_tqwf5"]
-[ext_resource type="PackedScene" uid="uid://bglxkmbmic3ha" path="res://scenes/canvas_layer.tscn" id="3_b5sp0"]
+[ext_resource type="Script" uid="uid://c62up0jlw6vr" path="res://scripts/furniture/Note.cs" id="1_tqwf5"]
+[ext_resource type="PackedScene" uid="uid://bglxkmbmic3ha" path="res://scenes/NoteMenu.tscn" id="3_b5sp0"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4kxuq"]
 size = Vector3(0.8442383, 3.0645752, 2.2872314)

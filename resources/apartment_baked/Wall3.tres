@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://iq553yfa744s"]
+
+[ext_resource type="Texture2D" uid="uid://b5ja0s1ymg5t1" path="res://resources/apartment_baked/apartment__baked_2.png" id="1_kb8w5"]
+
+[resource]
+resource_name = "Wall3"
+cull_mode = 2
+albedo_texture = ExtResource("1_kb8w5")
+roughness = 0.82111454
+emission = Color(0.9309246, 0.9309246, 0.9309246, 1)
+emission_operator = 1
+emission_texture = ExtResource("1_kb8w5")
+metadata/_gltf_primary_texture_coord = 0

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bk2ogo5xb7kla"]
 
 [ext_resource type="PackedScene" uid="uid://b8lf7n33mluh0" path="res://resources/door_with_frame/frame.glb" id="1_eyv6f"]
-[ext_resource type="Script" uid="uid://4isualvp10m3" path="res://scripts/Door.cs" id="1_mg2as"]
+[ext_resource type="Script" uid="uid://4isualvp10m3" path="res://scripts/furniture/Door.cs" id="1_mg2as"]
 [ext_resource type="PackedScene" uid="uid://b56f3mixkluu2" path="res://resources/door_with_frame/door.glb" id="2_mg2as"]
 [ext_resource type="AudioStream" uid="uid://6tr412ca7my1" path="res://resources/audio/66772__kevinkace__barrel-break-4.wav" id="4_1ebfc"]
 [ext_resource type="AudioStream" uid="uid://2bs63uk5jf45" path="res://resources/audio/250539__jhumbucker__door-pounding-increasing-intensity.wav" id="5_ao1jx"]
@@ -51,11 +51,11 @@ tracks/2/keys = {
 tracks/3/type = "method"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("DoorHinge")
+tracks/3/path = NodePath(".")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(1.9333333),
+"times": PackedFloat32Array(1.95),
 "transitions": PackedFloat32Array(1),
 "values": [{
 "args": [],
@@ -167,7 +167,7 @@ scale_curve = SubResource("CurveTexture_m78fr")
 [sub_resource type="BoxMesh" id="BoxMesh_vag8r"]
 size = Vector3(0.05, 0.05, 0.1)
 
-[node name="Door" type="Node3D" unique_id=845706289 node_paths=PackedStringArray("animationPlayer")]
+[node name="Door" type="Node3D" unique_id=59540302 node_paths=PackedStringArray("animationPlayer")]
 script = ExtResource("1_mg2as")
 animationPlayer = NodePath("AnimationPlayer")
 metadata/_custom_type_script = "uid://4isualvp10m3"
@@ -193,3 +193,5 @@ amount = 80
 explosiveness = 1.0
 process_material = SubResource("ParticleProcessMaterial_hqttp")
 draw_pass_1 = SubResource("BoxMesh_vag8r")
+
+[editable path="DoorHinge/Door"]
